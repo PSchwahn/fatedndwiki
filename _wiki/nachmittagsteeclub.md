@@ -3,8 +3,13 @@ layout: page
 title: Nachmittagstee-Club
 ---
 
-Der **Nachmittagstee-Club** ist einer der Clubs an der [Magierakademie Hong Kong]({{ "wiki/akadamie" | relative_url }}). Seine Präsidentin ist *Victoria Tosaka Waver*, welche gleichzeitig die Besitzerin von Bluff Island und Kens Ex-Freundin ist.
+Der **Nachmittagstee-Club** ist einer der Clubs an der [Magierakademie Hong Kong]({{ "wiki/akadamie" | relative_url }}).
 
-Weitere Mitglieder sind *Ellen*, *Erica* (Disziplinarkomittee) und *Jasmin*.
+Der Club trifft sich dienstags, donnerstags (am Nachmittag) und sonntags (zum Brunch).
 
-Laut Ken soll Victoria etwas über Siegfried Eichenschild und seine Puppen wissen.
+## Bekannte Mitglieder
+
+* [Victoria Tosaka-Waver]({{ "wiki/victoria" | relative_url }}) (Präsidentin und Gastgeberin)
+* Ellen (Verzauberung)
+* Erica (Weiße Magie, Disziplinarkomittee)
+* Jasmin (Illusion)

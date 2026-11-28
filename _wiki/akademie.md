@@ -19,9 +19,14 @@ title: Magierakademie Hong Kong
 
 Die Akademie wurde 1852 von *Patrick Waver, 1. Baron Bluff* gegründet. Ursprünglich gab es nur eine alchemistische Fakultät, welche hauptsächlich mit dem Abbau eines magischen Metalls auf Bluff Island beauftragt wurde (ein Copernicium-Isotop). Insbesondere verstärkt das Metallvorkommen die Fähigkeiten von Magiern, die sich auf ihr befinden.
 
+## Schutzzauber
+
+Bluff Island wurde von Patrick Waver mit Schutzzaubern belegt, die eine Erkennung der Insel von außen erschweren und Unbefugten, die sich Zutritt zur Insel verschaffen, die Erinnerung über ihren Aufenthalt verlieren ließen. Seit [Mays Ritual]({{ "wiki/may" | relative_url }}) trübt der Zauber bei fast allen Bewohnern der Insel auch die Erinnerung an das Ritual. 
+
 ## Weiteres Kollegium
 
+* Headmistress Tao
 * [Alex Sinclair]({{ "wiki/alex_sinclair" | relative_url }}) (Disziplinarkomittee)
-* Laurin und Lennart (Schwarze Magie)
+* [Laurin und Lennart]({{ "wiki/lennart" | relative_url }}) (Schwarze Magie)
 * Florian (Kampfmagie)
 * ...
